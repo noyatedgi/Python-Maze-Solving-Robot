@@ -15,8 +15,8 @@ CONFIGURATIONS = {
     
     "high_quality": {
         "window_size": (1600, 900),
-        "rows": 33, "cols": 61,    # Maximized for large screens
-        "animation_speed": 25,     # Fast animation
+        "rows": 41, "cols": 71,    # Maximized for large screens
+        "animation_speed": 50,     # Fast animation
         "ui_font_size": 28,        # Font size for algorithm info and timer
         "description": "High Quality - Maximum screen utilization with overlay UI"
     },

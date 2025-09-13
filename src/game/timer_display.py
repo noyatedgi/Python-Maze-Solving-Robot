@@ -130,10 +130,12 @@ class TimerDisplay:
         bg_surface.set_alpha(180)  # Semi-transparent black background
         
         # Position at top right with background
-        rect = surface.get_rect()
-        rect.topright = (self.window_size[0] - 20, 10)
         bg_rect = bg_surface.get_rect()
-        bg_rect.topright = (self.window_size[0] - 10, 10)
+        bg_rect.topright = (self.window_size[0] - 50, 15)
+        
+        # Position text centered within the background
+        rect = surface.get_rect()
+        rect.center = bg_rect.center
         
         screen.blit(bg_surface, bg_rect)
         screen.blit(surface, rect)
@@ -159,5 +161,13 @@ class TimerDisplay:
         bg_surface.fill((0, 0, 0))
         bg_surface.set_alpha(180)  # Semi-transparent black background
         
-        screen.blit(bg_surface, (10, 10))
-        screen.blit(surface, (20, 15))  # Text on top of background
+        # Position at top left with proper alignment
+        bg_rect = bg_surface.get_rect()
+        bg_rect.topleft = (25, 15)
+        
+        # Position text centered within the background
+        text_rect = surface.get_rect()
+        text_rect.center = bg_rect.center
+        
+        screen.blit(bg_surface, bg_rect)
+        screen.blit(surface, text_rect)
